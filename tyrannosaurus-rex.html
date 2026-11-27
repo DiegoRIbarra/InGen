@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ficha paleontológica del Tyrannosaurus rex: tamaño, peso, período geológico, familia y datos de incubación.">
+    <title>Tyrannosaurus rex | InGen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="src/css/dinos.css">
+    <link rel="icon" href="src/images/LogoInGen.jpg" type="image/x-icon">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="src/images/LogoInGen.jpg" alt="InGen"><span class="fw-bold fs-4">InGen</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active text-info" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Especies</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="nigersaurus.html">Nigersaurus</a></li>
+                            <li><a class="dropdown-item" href="spinosaurus.html">Spinosaurus</a></li>
+                            <li><a class="dropdown-item active" aria-current="page" href="tyrannosaurus-rex.html">Tyrannosaurus rex</a></li>
+                            <li><a class="dropdown-item" href="coahuilasaurus.html">Coahuilasaurus</a></li>
+                            <li><a class="dropdown-item" href="diplodocus.html">Diplodocus</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="atencionAlCliente.html">Atención al cliente</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="species-hero">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-8">
+                    <p class="species-kicker text-uppercase fw-bold mb-3">Programa de incubación · Perfil 03</p>
+                    <h1 class="species-title mb-3">Tyrannosaurus <em class="d-block mt-2">rex</em></h1>
+                    <p class="species-summary mb-0">Superdepredador apex de Laramidia. Contaba con un cráneo masivo equipado con la fuerza de mordida más potente entre los animales terrestres conocidos, dientes aserrados de 30 cm capaces de triturar hueso y extremidades delanteras reducidas pero musculosas.</p>
+                </div>
+                <div class="col-lg-4">
+                    <div class="specimen-visual"><img src="src/images/dinosaurios/T-rex.png" alt="Ilustración de un Tyrannosaurus rex"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container species-content">
+        <section class="row g-3 g-lg-4 mb-4 mb-lg-5" aria-label="Resumen del espécimen">
+            <div class="col-6 col-lg-3"><article class="stat-card"><i class="bi bi-rulers stat-icon" aria-hidden="true"></i><span class="stat-label">Longitud</span><strong class="stat-value">12.0–13.0 m</strong></article></div>
+            <div class="col-6 col-lg-3"><article class="stat-card"><i class="bi bi-arrows-vertical stat-icon" aria-hidden="true"></i><span class="stat-label">Altura a la cadera</span><strong class="stat-value">~3.7–4.0 m</strong></article></div>
+            <div class="col-6 col-lg-3"><article class="stat-card"><i class="bi bi-speedometer2 stat-icon" aria-hidden="true"></i><span class="stat-label">Peso estimado</span><strong class="stat-value">8.0–10.0 t</strong></article></div>
+            <div class="col-6 col-lg-3"><article class="stat-card"><i class="bi bi-hourglass-split stat-icon" aria-hidden="true"></i><span class="stat-label">Incubación estimada</span><strong class="stat-value">~3–6 meses</strong></article></div>
+        </section>
+
+        <div class="row g-4">
+            <section class="col-lg-7" aria-labelledby="datos-trex">
+                <article class="detail-card">
+                    <h2 class="detail-heading" id="datos-trex"><i class="bi bi-journal-text" aria-hidden="true"></i>Datos del espécimen</h2>
+                    <dl class="fact-list">
+                        <div><dt>Nombre científico</dt><dd><em>Tyrannosaurus rex</em></dd></div>
+                        <div><dt>Familia</dt><dd>Tyrannosauridae (subfamilia Tyrannosaurinae)</dd></div>
+                        <div><dt>Período geológico</dt><dd>Cretácico Superior, hace ~68–66 millones de años</dd></div>
+                        <div><dt>Características del huevo</dt><dd><span class="egg-chip" style="--egg-base:#737875;--egg-mark:#c84a3b">Gris con rojo</span></dd></div>
+                    </dl>
+                </article>
+            </section>
+            <section class="col-lg-5" aria-labelledby="piel-trex">
+                <article class="detail-card">
+                    <h2 class="detail-heading" id="piel-trex"><i class="bi bi-palette" aria-hidden="true"></i>Coloración y piel</h2>
+                    <p class="text-secondary mb-0">Piel escamosa de color gris o pardo con matices y crestas oculares de tono rojo/naranja vivo de exhibición dominante.</p>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer py-4"><div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-center text-sm-start"><span class="fw-bold">InGen <i class="bi bi-activity text-info" aria-hidden="true"></i></span><a class="link-secondary" href="index.html">Volver al inicio</a><small class="text-secondary">&copy; 2026 International Genetics Incorporated</small></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</body>
+</html>
