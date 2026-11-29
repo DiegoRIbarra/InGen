@@ -283,9 +283,12 @@
         .org-branch { grid-template-columns: repeat(2, 1fr); max-width: 650px; margin: 0 auto 2.5rem; }
         .org-team { grid-template-columns: repeat(4, 1fr); }
         .department-card, .work-grid article { height: 100%; padding: 1.5rem; border: 1px solid rgba(108, 119, 94, .25); background: rgba(255,255,255,.25); }
+        .work-grid article { background: linear-gradient(145deg, #1b2529, #11181d); border-color: rgba(156, 175, 136, .24); }
         .department-card i, .work-grid i { color: var(--ingen-accent); font-size: 1.8rem; }
         .department-card h3, .work-grid h3 { margin-top: 1rem; font-size: 1.1rem; }
         .department-card p, .work-grid p, .tracking-note { color: #667061; line-height: 1.6; }
+        .work-grid h3 { color: #f8f9fa; }
+        .work-grid p { color: #c5cdd3; }
         .work-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
         .commitment-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: #c5bdaf; }
         .commitment-grid article { display: flex; min-height: 240px; flex-direction: column; padding: 1.5rem; background: #e9e6dc; }
