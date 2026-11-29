@@ -24,11 +24,50 @@
         main { margin: auto; max-width: 1240px; padding: 36px 24px 70px; }
         .crumbs { color: var(--muted); font-size: 13px; margin-bottom: 28px; }
         .hero { align-items: center; background: linear-gradient(120deg, rgba(28,42,42,.7), rgba(32,48,38,.44)); backdrop-filter: blur(18px) saturate(125%); border: 1px solid rgba(255,255,255,.14); border-radius: 20px; box-shadow: inset 0 1px rgba(255,255,255,.1), 0 24px 60px rgba(0,0,0,.2); display: flex; justify-content: space-between; margin-bottom: 44px; overflow: hidden; padding: 42px 7%; }
-        body.detail-mode .crumbs, body.detail-mode .hero { display: none; }
+        body.detail-mode .crumbs, body.detail-mode .hero, body.detail-mode .incubation-program { display: none; }
         .hero h1 { font-size: clamp(32px, 5vw, 58px); line-height: 1; margin: 12px 0; max-width: 570px; }
         .hero p { color: var(--muted); font-size: 17px; max-width: 490px; }
         .hero-mark { color: var(--green); font-size: 130px; opacity: .7; }
         .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+        .incubation-program { margin-bottom: 48px; }
+        .program-heading { margin-bottom: 22px; }
+        .program-heading h2 { margin: 7px 0; }
+        .program-heading p { color: var(--muted); margin: 0; max-width: 680px; }
+        .program-feature, .egg-complement { background: linear-gradient(145deg, rgba(31,43,43,.76), rgba(16,24,29,.68)); border: 1px solid rgba(255,255,255,.14); border-radius: 20px; box-shadow: inset 0 1px rgba(255,255,255,.08), 0 24px 60px rgba(0,0,0,.2); overflow: hidden; }
+        .program-feature { align-items: center; display: grid; gap: clamp(20px, 4vw, 52px); grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); padding: clamp(22px, 4vw, 46px); }
+        .program-visual { align-items: center; background: radial-gradient(ellipse at center, rgba(156,175,136,.12), transparent 68%); display: flex; justify-content: center; min-height: 300px; overflow: hidden; }
+        .program-visual img { filter: drop-shadow(0 22px 28px rgba(0,0,0,.4)); height: auto; max-height: 510px; object-fit: contain; width: min(175%, 900px); }
+        .program-tag { border: 1px solid rgba(156,175,136,.4); border-radius: 999px; color: var(--green); display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .1em; margin-bottom: 14px; padding: 6px 10px; text-transform: uppercase; }
+        .program-tag + .category { display: block; margin-top: 12px; }
+        .program-info h3, .egg-complement h3 { font-size: clamp(24px, 3vw, 34px); line-height: 1.15; margin: 9px 0 12px; }
+        .program-description { color: var(--muted); line-height: 1.65; }
+        .program-info .program-price, .egg-complement-info .program-price { font-size: 28px; margin-top: 20px; }
+        .program-stock { color: var(--muted); font-size: 13px; margin: 8px 0 14px; }
+        .program-info .program-button, .egg-complement-info .program-button { margin-top: 0; padding: 12px 18px; }
+        .egg-complement { align-items: center; display: grid; gap: 30px; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); margin-top: 18px; padding: clamp(22px, 4vw, 38px); }
+        .egg-complement-image { align-items: center; display: flex; justify-content: center; }
+        .egg-complement-image img { filter: drop-shadow(0 14px 20px rgba(0,0,0,.3)); height: auto; max-height: 270px; object-fit: contain; width: min(100%, 500px); }
+        .egg-selection { margin-top: 34px; }
+        .egg-selection-heading { margin-bottom: 16px; }
+        .egg-selection-heading h3 { font-size: 22px; margin: 0 0 6px; }
+        .egg-selection-heading p { color: var(--muted); margin: 0; }
+        .individual-eggs { display: grid; gap: 14px; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+        .egg-product { background: linear-gradient(145deg, rgba(31,43,43,.7), rgba(16,24,29,.58)); border: 1px solid rgba(255,255,255,.13); border-radius: 14px; display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
+        .egg-product-visual { align-items: center; background: radial-gradient(ellipse at center, rgba(156,175,136,.12), transparent 68%); display: flex; height: 245px; justify-content: center; padding: 10px; }
+        .egg-product-photo { display: block; max-width: 100%; overflow: hidden; position: relative; width: min(var(--egg-width), 100%); aspect-ratio: var(--egg-ratio); }
+        .egg-product-photo img { height: auto; left: var(--egg-source-left); max-width: none; position: absolute; top: var(--egg-source-top); width: var(--egg-source-width); }
+        .egg-product-info { display: flex; flex: 1; flex-direction: column; padding: 14px; }
+        .egg-product-info h4 { font-size: 15px; line-height: 1.35; margin: 7px 0; }
+        .egg-product-info .program-description { font-size: 13px; line-height: 1.45; margin: 0 0 12px; }
+        .egg-product-info .price { font-size: 20px; margin-top: auto; }
+        .egg-product-info .stock { margin-bottom: 0; }
+        .program-bundle { align-items: center; background: linear-gradient(125deg, rgba(37,54,46,.84), rgba(18,27,30,.82)); border: 1px solid rgba(156,175,136,.45); border-radius: 20px; box-shadow: 0 18px 45px rgba(0,0,0,.2); display: grid; gap: clamp(20px, 4vw, 48px); grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); margin-top: 20px; overflow: hidden; padding: clamp(22px, 4vw, 40px); }
+        .bundle-visual { align-items: center; background: radial-gradient(ellipse at center, rgba(156,175,136,.1), transparent 72%); display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); min-width: 0; }
+        .bundle-visual img { filter: drop-shadow(0 16px 18px rgba(0,0,0,.35)); height: auto; max-height: 230px; object-fit: contain; width: 100%; }
+        .bundle-plus { color: var(--green); font-size: 28px; font-weight: 800; }
+        .bundle-info h3 { font-size: clamp(23px, 3vw, 32px); line-height: 1.15; margin: 9px 0 12px; }
+        .bundle-info .program-price { font-size: 30px; margin: 17px 0 8px; }
+        .bundle-saving { color: var(--green); font-size: 13px; font-weight: 700; margin: 0 0 12px; }
         .section-head { align-items: end; display: flex; justify-content: space-between; margin: 35px 0 17px; }
         h2 { font-size: 29px; margin: 0; }
         .section-head p { color: var(--muted); margin: 0; }
@@ -77,9 +116,10 @@
         .checkout { background: var(--green); border: 0; border-radius: 6px; color: #0d1117; cursor: pointer; font-weight: 700; margin-top: 15px; padding: 13px; width: 100%; }
         footer { background: #010409; color: #d8e2d9; padding: 28px 5%; text-align: center; }
         footer small { color: #9baa9f; }
-        @media (max-width: 900px) { .products { grid-template-columns: repeat(3, 1fr); } .hero-mark { font-size: 80px; } }
-        @media (max-width: 650px) { .links { display: none; } main { padding: 24px 15px 50px; } .hero { padding: 30px 24px; } .hero-mark { display: none; } .products { grid-template-columns: repeat(2, 1fr); } .product-image { height: 155px; } .detail { padding: 20px; } .detail-grid { gap: 20px; grid-template-columns: 1fr; } .detail-photo { height: 280px; } }
-        @media (max-width: 390px) { .products { grid-template-columns: 1fr; } }
+        @media (max-width: 1050px) { .individual-eggs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+        @media (max-width: 900px) { .products { grid-template-columns: repeat(3, 1fr); } .hero-mark { font-size: 80px; } .program-feature { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); } }
+        @media (max-width: 650px) { .links { display: none; } main { padding: 24px 15px 50px; } .hero { padding: 30px 24px; } .hero-mark { display: none; } .products { grid-template-columns: repeat(2, 1fr); } .product-image { height: 155px; } .detail { padding: 20px; } .detail-grid { gap: 20px; grid-template-columns: 1fr; } .detail-photo { height: 280px; } .program-feature, .egg-complement, .program-bundle { grid-template-columns: 1fr; } .program-visual { min-height: 270px; } .program-visual img { max-height: 440px; width: min(190%, 900px); } .egg-complement-image img { max-height: 220px; } .program-info h3, .egg-complement h3 { font-size: 26px; } .individual-eggs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .egg-product-visual { height: 240px; } .bundle-visual img { max-height: 180px; } }
+        @media (max-width: 390px) { .products, .individual-eggs { grid-template-columns: 1fr; } .egg-product-visual { height: 240px; } }
     </style>
 </head>
 <body>
@@ -96,6 +136,16 @@
         <section class="hero">
             <div><span class="eyebrow">Explora. Aprende. Descubre.</span><h1>Ciencia que trasciende.</h1><p>Productos y experiencias para acercarte al mundo de la genética y la paleontología.</p></div>
             <i class="bi bi-fingerprint hero-mark" aria-hidden="true"></i>
+        </section>
+        <section class="incubation-program" id="programa-incubacion" aria-labelledby="incubation-title">
+            <div class="program-heading">
+                <span class="eyebrow">Proyecto estelar</span>
+                <h2 id="incubation-title">Programa de incubación InGen</h2>
+                <p>Conoce la incubadora de precisión, elige huevos individuales o adquiere el paquete de cinco especies. Al final encontrarás una oferta especial para el programa completo.</p>
+            </div>
+            <div id="incubation-program-content">
+                <p class="empty">Cargando el programa de incubación...</p>
+            </div>
         </section>
         <div id="catalogo">
             <section id="catalog-section">
@@ -129,6 +179,73 @@
                 <p class="product-desc">${product.descripcion}</p><div class="price">${money(product.precio)}${product.precioAnterior ? `<span class="old-price">${money(product.precioAnterior)}</span>` : ""}</div>
                 <p class="stock ${stock[product.id] < 5 ? "low" : ""}">${stock[product.id] > 0 ? `${stock[product.id]} disponibles` : "Agotado"}</p>
                 <button class="add" data-add="${product.id}" ${stock[product.id] < 1 ? "disabled" : ""}>${stock[product.id] > 0 ? "Agregar al carrito" : "Agotado"}</button></div></article>`;
+        function renderIncubationProduct(product, isIncubator) {
+            const available = stock[product.id];
+            const price = `${money(product.precio)}${product.precioAnterior ? `<span class="old-price">${money(product.precioAnterior)}</span>` : ""}`;
+            const stockLabel = available > 0 ? `${available} disponibles` : "Agotado";
+            const buttonLabel = available > 0 ? "Agregar al carrito" : "Agotado";
+            const stockClass = available < 5 ? "low" : "";
+            const image = `<img src="${product.imagen}" alt="${product.nombre}" loading="lazy">`;
+            const productInfo = `<span class="program-tag">${product.etiqueta || product.categoria}</span><span class="category">${product.categoria}</span><h3>${product.nombre}</h3><p class="program-description">${product.descripcion}</p><div class="price program-price">${price}</div><p class="stock program-stock ${stockClass}">${stockLabel}</p><button class="add program-button" data-add="${product.id}" ${available < 1 ? "disabled" : ""}><i class="bi bi-bag-plus" aria-hidden="true"></i> ${buttonLabel}</button>`;
+
+            if (isIncubator) {
+                return `<article class="program-feature"><div class="program-visual">${image}</div><div class="program-info">${productInfo}</div></article>`;
+            }
+
+            return `<article class="egg-complement"><div class="egg-complement-info">${productInfo}</div><div class="egg-complement-image">${image}</div></article>`;
+        }
+        const eggProductIds = ["huevo-nigersaurus", "huevo-tyrannosaurus-rex", "huevo-spinosaurus", "huevo-diplodocus", "huevo-coahuilasaurus"];
+        const eggPhotoSettings = {
+            "huevo-nigersaurus": { width: 108, ratio: .7832, sourceWidth: "102.68%", sourceLeft: "-1.79%", sourceTop: "-125.87%" },
+            "huevo-tyrannosaurus-rex": { width: 136, ratio: .7143, sourceWidth: "101.7%", sourceLeft: "-.85%", sourceTop: "-94.22%" },
+            "huevo-spinosaurus": { width: 142, ratio: .641, sourceWidth: "100.8%", sourceLeft: "-.8%", sourceTop: "-61.03%" },
+            "huevo-diplodocus": { width: 154, ratio: .6748, sourceWidth: "101.44%", sourceLeft: "-.36%", sourceTop: "-49.51%" },
+            "huevo-coahuilasaurus": { width: 162, ratio: .7105, sourceWidth: "101.35%", sourceLeft: "0%", sourceTop: "-46.41%" }
+        };
+        function renderIndividualEggProduct(product) {
+            const available = stock[product.id];
+            const settings = eggPhotoSettings[product.id];
+            return `<article class="egg-product">
+                <div class="egg-product-visual"><span class="egg-product-photo" style="--egg-width: ${settings.width}px; --egg-ratio: ${settings.ratio}; --egg-source-width: ${settings.sourceWidth}; --egg-source-left: ${settings.sourceLeft}; --egg-source-top: ${settings.sourceTop}"><img src="${product.imagen}" alt="${product.nombre}" loading="lazy"></span></div>
+                <div class="egg-product-info"><span class="category">${product.etiqueta}</span><h4>${product.nombre}</h4>
+                    <p class="program-description">${product.descripcion}</p><div class="price">${money(product.precio)}</div>
+                    <p class="stock ${available < 5 ? "low" : ""}">${available > 0 ? `${available} disponibles` : "Agotado"}</p>
+                    <button class="add program-button" data-add="${product.id}" ${available < 1 ? "disabled" : ""}>${available > 0 ? "Agregar al carrito" : "Agotado"}</button></div>
+            </article>`;
+        }
+        function renderBundleProduct(product) {
+            const available = stock[product.id];
+            const incubator = products.find(item => item.id === "incubadora-laboratorio");
+            const eggPack = products.find(item => item.id === "paquete-huevos-incubacion");
+            const saving = product.precioAnterior - product.precio;
+            return `<article class="program-bundle">
+                <div class="bundle-visual"><img src="${incubator.imagen}" alt="${incubator.nombre}" loading="lazy"><span class="bundle-plus" aria-hidden="true">+</span><img src="${eggPack.imagen}" alt="${eggPack.nombre}" loading="lazy"></div>
+                <div class="bundle-info"><span class="program-tag">${product.etiqueta}</span><span class="category">${product.categoria}</span>
+                    <h3>${product.nombre}</h3><p class="program-description">${product.descripcion}</p>
+                    <div class="price program-price">${money(product.precio)}<span class="old-price">${money(product.precioAnterior)}</span></div>
+                    <p class="bundle-saving">Ahorras ${money(saving)} en el paquete</p>
+                    <p class="stock program-stock ${available < 2 ? "low" : ""}">${available > 0 ? `${available} paquetes disponibles` : "Agotado"}</p>
+                    <button class="add program-button" data-add="${product.id}" ${available < 1 ? "disabled" : ""}><i class="bi bi-bag-plus" aria-hidden="true"></i> ${available > 0 ? "Agregar oferta al carrito" : "Agotado"}</button></div>
+            </article>`;
+        }
+        function renderIncubationProgram() {
+            const content = document.querySelector("#incubation-program-content");
+            const incubator = products.find(product => product.id === "incubadora-laboratorio");
+            const eggPack = products.find(product => product.id === "paquete-huevos-incubacion");
+            const bundle = products.find(product => product.id === "combo-incubadora-paquete-huevos");
+            const eggs = eggProductIds.map(id => products.find(product => product.id === id));
+            if (!incubator || !eggPack || !bundle || eggs.some(product => !product)) {
+                content.innerHTML = `<p class="error">No se encontró la información completa del programa de incubación en el catálogo.</p>`;
+                return;
+            }
+            content.innerHTML = `${renderIncubationProduct(incubator, true)}
+                <section class="egg-selection" aria-labelledby="egg-selection-title">
+                    <div class="egg-selection-heading"><h3 id="egg-selection-title">Huevos individuales</h3><p>Elige la especie que deseas incorporar al programa de incubación.</p></div>
+                    <div class="individual-eggs">${eggs.map(renderIndividualEggProduct).join("")}</div>
+                </section>
+                ${renderIncubationProduct(eggPack, false)}${renderBundleProduct(bundle)}`;
+            content.querySelectorAll("[data-add]").forEach(button => button.addEventListener("click", () => addToCart(button.dataset.add)));
+        }
         let products = [];
         async function loadProducts() {
             try {
@@ -136,10 +253,13 @@
                 if (!response.ok) throw new Error("No se pudo cargar el catálogo.");
                 products = await response.json();
                 products.forEach(product => stock[product.id] = Number(localStorage.getItem(`ingen-stock-${product.id}`) ?? product.stock));
+                syncBundleStock();
+                renderIncubationProgram();
                 renderCatalog();
                 renderCart();
             } catch (error) {
                 document.querySelector("#catalog-grid").innerHTML = `<p class="error">No fue posible cargar el catálogo. ${error.message}</p>`;
+                document.querySelector("#incubation-program-content").innerHTML = `<p class="error">No fue posible cargar el programa de incubación. ${error.message}</p>`;
             }
         }
         function renderCatalog() {
@@ -148,10 +268,10 @@
                 document.querySelector("#catalog-kicker").textContent = activeFilter === "offers" ? "Selección InGen" : "Catálogo completo";
                 document.querySelector("#catalog-title").textContent = activeFilter === "offers" ? "Ofertas exclusivas" : "Todos los productos";
                 document.querySelector("#count").textContent = `${visibleProducts.length} productos`;
-                document.querySelectorAll(".product").forEach(item => item.addEventListener("click", event => {
+                document.querySelectorAll("#catalog-grid .product").forEach(item => item.addEventListener("click", event => {
                     if (!event.target.closest("[data-add]")) showDetail(item.dataset.id);
                 }));
-                document.querySelectorAll("[data-add]").forEach(button => button.addEventListener("click", event => {
+                document.querySelectorAll("#catalog-grid [data-add]").forEach(button => button.addEventListener("click", event => {
                     event.stopPropagation();
                     addToCart(button.dataset.add);
                 }));
@@ -188,21 +308,41 @@
         function addToCart(id) {
             if (!stock[id]) return;
             cart[id] = (cart[id] || 0) + 1;
-            stock[id]--;
+            if (id === "combo-incubadora-paquete-huevos") {
+                updateStock("incubadora-laboratorio", -1);
+                updateStock("paquete-huevos-incubacion", -1);
+            } else {
+                updateStock(id, -1);
+            }
+            syncBundleStock();
             localStorage.setItem("ingen-cart", JSON.stringify(cart));
-            localStorage.setItem(`ingen-stock-${id}`, stock[id]);
             renderCatalog();
             renderCart();
+            renderIncubationProgram();
         }
         function removeFromCart(id) {
             if (!cart[id]) return;
             cart[id]--;
-            stock[id]++;
+            if (id === "combo-incubadora-paquete-huevos") {
+                updateStock("incubadora-laboratorio", 1);
+                updateStock("paquete-huevos-incubacion", 1);
+            } else {
+                updateStock(id, 1);
+            }
             if (!cart[id]) delete cart[id];
+            syncBundleStock();
             localStorage.setItem("ingen-cart", JSON.stringify(cart));
-            localStorage.setItem(`ingen-stock-${id}`, stock[id]);
             renderCatalog();
             renderCart();
+            renderIncubationProgram();
+        }
+        function updateStock(id, change) {
+            stock[id] += change;
+            localStorage.setItem(`ingen-stock-${id}`, stock[id]);
+        }
+        function syncBundleStock() {
+            const bundle = products.find(product => product.id === "combo-incubadora-paquete-huevos");
+            if (bundle) stock[bundle.id] = Math.min(bundle.stock, stock["incubadora-laboratorio"], stock["paquete-huevos-incubacion"]);
         }
         function renderCart() {
             const entries = Object.entries(cart);

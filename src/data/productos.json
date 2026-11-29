@@ -52,12 +52,85 @@
   },
   {
     "id": "incubadora-laboratorio",
-    "nombre": "Incubadora de laboratorio",
-    "descripcion": "Equipo para mantener condiciones controladas de temperatura durante procesos de investigación biológica y monitoreo experimental.",
-    "categoria": "Laboratorio",
-    "precio": 8750,
+    "nombre": "Incubadora de precisión InGen",
+    "descripcion": "Equipo de incubación para mantener condiciones controladas durante el desarrollo y monitoreo experimental de huevos. Su cámara transparente permite observar el espécimen durante el ciclo de incubación.",
+    "categoria": "Programa de incubación",
+    "precio": 17500,
     "stock": 4,
-    "imagen": "src/images/incubadoras.jpeg"
+    "imagen": "src/images/dinosaurios/incubacion/incubadora.png",
+    "etiqueta": "Proyecto estelar"
+  },
+  {
+    "id": "huevo-nigersaurus",
+    "nombre": "Huevo individual de Nigersaurus taqueti",
+    "descripcion": "Huevo gris con manchas negras, de presentación compacta. Compatible con el programa de incubación InGen.",
+    "categoria": "Programa de incubación",
+    "precio": 5000,
+    "stock": 10,
+    "imagen": "src/images/dinosaurios/incubacion/niggersuaurus_huevo.png",
+    "etiqueta": "Huevo individual"
+  },
+  {
+    "id": "huevo-tyrannosaurus-rex",
+    "nombre": "Huevo individual de Tyrannosaurus rex",
+    "descripcion": "Huevo gris con marcas rojas, preparado para el programa de incubación InGen.",
+    "categoria": "Programa de incubación",
+    "precio": 5000,
+    "stock": 10,
+    "imagen": "src/images/dinosaurios/incubacion/trex_huevo.png",
+    "etiqueta": "Huevo individual"
+  },
+  {
+    "id": "huevo-spinosaurus",
+    "nombre": "Huevo individual de Spinosaurus aegyptiacus",
+    "descripcion": "Huevo verde con marcas negras, preparado para el programa de incubación InGen.",
+    "categoria": "Programa de incubación",
+    "precio": 5000,
+    "stock": 10,
+    "imagen": "src/images/dinosaurios/incubacion/spinosaurus_huevo.png",
+    "etiqueta": "Huevo individual"
+  },
+  {
+    "id": "huevo-diplodocus",
+    "nombre": "Huevo individual de Diplodocus carnegii",
+    "descripcion": "Huevo claro con marcas verdes, preparado para el programa de incubación InGen.",
+    "categoria": "Programa de incubación",
+    "precio": 5000,
+    "stock": 10,
+    "imagen": "src/images/dinosaurios/incubacion/diplodocus_huevo.png",
+    "etiqueta": "Huevo individual"
+  },
+  {
+    "id": "huevo-coahuilasaurus",
+    "nombre": "Huevo individual de Coahuilasaurus lipani",
+    "descripcion": "Huevo claro con marcas rojas, preparado para el programa de incubación InGen.",
+    "categoria": "Programa de incubación",
+    "precio": 5000,
+    "stock": 10,
+    "imagen": "src/images/dinosaurios/incubacion/coahuilasaurus_huevo.png",
+    "etiqueta": "Huevo individual"
+  },
+  {
+    "id": "paquete-huevos-incubacion",
+    "nombre": "Paquete de 5 huevos para incubar",
+    "descripcion": "Colección de cinco huevos con diseños y tamaños distintivos de Nigersaurus, Tyrannosaurus rex, Spinosaurus, Diplodocus y Coahuilasaurus. Complemento para el programa de incubación InGen.",
+    "categoria": "Programa de incubación",
+    "precio": 20000,
+    "precioAnterior": 25000,
+    "stock": 10,
+    "imagen": "src/images/dinosaurios/incubacion/huevos.png",
+    "etiqueta": "20% de descuento"
+  },
+  {
+    "id": "combo-incubadora-paquete-huevos",
+    "nombre": "Oferta: incubadora InGen + paquete de 5 huevos",
+    "descripcion": "Llévate la Incubadora de precisión InGen y el paquete de cinco huevos por $30,000 MXN. Ahorra $7,500 MXN frente al precio regular de ambos productos.",
+    "categoria": "Programa de incubación",
+    "precio": 30000,
+    "precioAnterior": 37500,
+    "stock": 4,
+    "imagen": "src/images/dinosaurios/incubacion/incubadora.png",
+    "etiqueta": "Oferta de paquete"
   },
   {
     "id": "secuenciacion-adn",

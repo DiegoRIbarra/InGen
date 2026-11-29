@@ -232,6 +232,42 @@ body {
     font-weight: 600;
 }
 
+.fact-list .egg-fact {
+    display: block;
+}
+
+.fact-list .egg-fact dt {
+    margin-bottom: .75rem;
+}
+
+.egg-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .75rem;
+    margin: 0;
+}
+
+.egg-photo-frame {
+    display: block;
+    flex: 0 0 auto;
+    width: var(--egg-width);
+    height: var(--egg-height);
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: .85rem;
+    background: rgba(0, 0, 0, .18);
+}
+
+.egg-photo-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center var(--egg-position);
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, .35));
+}
+
 .egg-chip {
     display: inline-flex;
     align-items: center;
@@ -270,6 +306,7 @@ body {
         grid-template-columns: 1fr;
         gap: .25rem;
     }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
