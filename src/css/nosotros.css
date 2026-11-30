@@ -174,6 +174,7 @@
             text-transform: uppercase;
         }
         .action-sequence .action-card {
+            position: relative;
             border-color: var(--ingen-accent);
             box-shadow: 0 12px 28px rgba(156, 175, 136, .14);
         }
@@ -207,8 +208,16 @@
         .card-reveal { display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(156,175,136,.22); color: #dbe6d1; font-size: .85rem; line-height: 1.6; }
         .strategy-card.is-selected .card-reveal { display: block; }
         .action-progress { height: 6px; margin-top: 1.2rem; overflow: hidden; background: rgba(156,175,136,.15); border-radius: 999px; }
-        .action-progress span { display: block; width: 0; height: 100%; background: var(--ingen-accent); border-radius: inherit; transition: width 4.2s linear; }
+        .action-progress span { display: block; width: 0; height: 100%; background: var(--ingen-accent); border-radius: inherit; transition: width 20s linear; }
         .progress-label { display: block; margin-top: .55rem; color: var(--ingen-accent); font-size: .7rem; }
+        .action-controls { position: absolute; top: .85rem; right: .85rem; display: flex; align-items: center; gap: .1rem; margin: 0 !important; padding: .15rem; border: 1px solid rgba(190,210,168,.14); border-radius: 999px; background: rgba(156,175,136,.035); }
+        .action-control { display: inline-grid; width: 1.9rem; height: 1.9rem; place-items: center; border: 0; border-radius: 50%; background: transparent; color: rgba(203,214,192,.68); font-size: .85rem; transition: background-color .2s ease, color .2s ease; }
+        .action-control:hover { background: rgba(156,175,136,.1); color: #dbe6d1; }
+        .action-control:active { background: rgba(156,175,136,.18); }
+        .action-control:focus-visible { outline: 2px solid #dbe6d1; outline-offset: 1px; }
+        .action-controls [data-action="previous"]:hover i { transform: translateX(-2px); }
+        .action-controls [data-action="next"]:hover i { transform: translateX(2px); }
+        .action-control i { transition: transform .2s ease; }
         @media (prefers-reduced-motion: reduce) {
             .action-progress span { width: 100% !important; transition: none; }
         }

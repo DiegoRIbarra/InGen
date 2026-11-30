@@ -230,6 +230,10 @@
                             <p class="text-secondary small mb-0"><strong>Tiempo:</strong> <span data-action="time">Primeras dos semanas de prueba</span></p>
                             <div class="action-progress" role="progressbar" aria-label="Progreso de identificación" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
                             <small class="progress-label" data-action="progressLabel">Etapa 1 de 3 · Identificación</small>
+                            <div class="action-controls d-flex justify-content-between mt-3">
+                                <button class="action-control" type="button" data-action="previous" aria-label="Etapa anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+                                <button class="action-control" type="button" data-action="next" aria-label="Etapa siguiente"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+                            </div>
                         </article>
                     </div>
                 </div>
@@ -297,7 +301,8 @@
             { label: '02 · Registro', title: 'Bitácora digital', owner: 'TI', resources: '$1.2 millones', time: 'Revisiones diarias durante las pruebas', name: 'registro' },
             { label: '03 · Validación', title: 'Control de datos', owner: 'TI y Adiestramiento', resources: '$4.1 billones', time: 'Durante las pruebas del prototipo', name: 'validación' }
         ];
-        const actionDuration = 4200;
+        const actionDuration = 20000;
+        const actionAutoAdvance = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         let actionIndex = 0;
         let actionTimer;
         function showActionStep(index) {
@@ -313,15 +318,28 @@
             const progressFill = progress.querySelector('span');
             progress.setAttribute('aria-label', `Progreso de ${step.name}`);
             progress.setAttribute('aria-valuenow', '0');
+            progressFill.style.transition = 'none';
             progressFill.style.width = '0%';
+            progressFill.offsetWidth;
+            progressFill.style.removeProperty('transition');
             window.requestAnimationFrame(() => {
                 progressFill.style.width = '100%';
                 progress.setAttribute('aria-valuenow', '100');
             });
             window.clearTimeout(actionTimer);
-            actionTimer = window.setTimeout(() => showActionStep((actionIndex + 1) % actionSteps.length), actionDuration);
+            if (actionAutoAdvance) {
+                actionTimer = window.setTimeout(() => showActionStep((actionIndex + 1) % actionSteps.length), actionDuration);
+            }
         }
-        if (actionCard && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) showActionStep(0);
+        if (actionCard) {
+            actionCard.querySelector('[data-action="previous"]').addEventListener('click', () => {
+                showActionStep((actionIndex - 1 + actionSteps.length) % actionSteps.length);
+            });
+            actionCard.querySelector('[data-action="next"]').addEventListener('click', () => {
+                showActionStep((actionIndex + 1) % actionSteps.length);
+            });
+            showActionStep(0);
+        }
     </script>
     <!-- Bootstrap 5 JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
